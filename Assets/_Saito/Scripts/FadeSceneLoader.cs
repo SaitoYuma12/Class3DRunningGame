@@ -26,7 +26,11 @@ public class FadeSceneLoader : MonoBehaviour
     {
         StartCoroutine(FadeOutAndIn(sceneIndex));
     }
-
+    /// <summary>
+    /// フェードアウトとフェードインを順番にする
+    /// </summary>
+    /// <param name="sceneIndex"></param>
+    /// <returns></returns>
     public IEnumerator FadeOutAndIn(int sceneIndex)
     {
         fadePanel.enabled = true;
